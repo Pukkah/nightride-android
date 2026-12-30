@@ -4,6 +4,8 @@ A small Android app for listening to [nightride.fm](https://nightride.fm) radio 
 
 ![Android Auto showing the station grid and the now-playing screen](docs/android-auto.webp)
 
+![Android Auto split screen: navigation (blurred) next to the Nightride player card](docs/split-screen.webp)
+
 ![Phone app showing Nightride FM, Horrorsynth and EBSM](docs/screenshots.webp)
 
 > **Unofficial fan project.** Not affiliated with or endorsed by Nightride FM. The name, logo and streams belong to them. They have their own Android app, and you can support them on [Patreon](https://www.patreon.com/nightridefm).
