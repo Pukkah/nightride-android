@@ -4,7 +4,7 @@ A small Android app for listening to [nightride.fm](https://nightride.fm) radio 
 
 ![Android Auto showing the station grid and the now-playing screen](docs/android-auto.webp)
 
-![Android Auto split screen: navigation (blurred) next to the Nightride player card](docs/split-screen.webp)
+![Android Auto split screen: navigation next to the Nightride player card](docs/split-screen.webp)
 
 ![Phone app showing Nightride FM, Horrorsynth and EBSM](docs/screenshots.webp)
 
