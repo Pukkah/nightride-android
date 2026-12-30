@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/app_background</item>
+    </style>
+
+    <!-- Accent colours for Android Auto, which may use or ignore them. It draws everything else. -->
+    <style name="CarTheme" parent="android:Theme.Material">
+        <item name="android:colorPrimary">#7F00FF</item>
+        <item name="android:colorPrimaryDark">#2A0A4A</item>
+        <item name="android:colorAccent">#FF3DF2</item>
+    </style>
+</resources>
