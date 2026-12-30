@@ -22,6 +22,7 @@ import androidx.media3.exoplayer.trackselection.DefaultTrackSelector
 import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy
 import androidx.media3.exoplayer.util.EventLogger
 import androidx.media3.extractor.metadata.id3.TextInformationFrame
+import androidx.media3.session.DefaultMediaNotificationProvider
 import androidx.media3.session.LibraryResult
 import androidx.media3.session.MediaConstants
 import androidx.media3.session.MediaLibraryService
@@ -62,6 +63,10 @@ class PlaybackService : MediaLibraryService() {
 
     override fun onCreate() {
         super.onCreate()
+        // Also shown on the player card in Android Auto's split screen.
+        setMediaNotificationProvider(
+            DefaultMediaNotificationProvider(this).apply { setSmallIcon(R.drawable.logo) }
+        )
         // The HLS playlist doesn't state channel count or sample rate, and by default ExoPlayer
         // won't switch bitrate between audio streams unless it knows those match.
         val trackSelector = DefaultTrackSelector(this).apply {
